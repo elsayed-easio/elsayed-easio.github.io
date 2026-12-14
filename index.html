@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EAS Dev | Elsayed Ashraf Abdelfattah Salah – Web &amp; AI Automation Developer</title>
+<meta name="claude:search" content="An interactive online CV and portfolio for a web and AI automation developer. Visitors scroll through a glowing 3D particle scene that morphs between shapes, try a live automation workflow demo, swipe through project screenshots and find every social account. Dark, cinematic developer portfolio in English and Arabic.">
+<meta name="description" content="EAS Dev is the brand of Elsayed Ashraf Abdelfattah Salah (السيد أشرف عبد الفتاح صلاح), a web developer and n8n AI automation builder from Menoufia, Egypt. Interactive CV, projects, skills and all EAS Dev accounts.">
+<meta name="author" content="Elsayed Ashraf Abdelfattah Salah">
+<meta name="theme-color" content="#05060f">
+<link rel="canonical" href="https://elsayed-easio.github.io/">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="artifact-thumbnail" href="assets/img/og-image.jpg">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="EAS Dev">
+<meta property="og:title" content="EAS Dev | Elsayed Ashraf Abdelfattah Salah">
+<meta property="og:description" content="Web &amp; AI automation developer. Interactive CV, projects and all EAS Dev accounts in one place.">
+<meta property="og:url" content="https://elsayed-easio.github.io/">
+<meta property="og:image" content="https://elsayed-easio.github.io/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EAS Dev | Elsayed Ashraf Abdelfattah Salah">
+<meta name="twitter:description" content="Web &amp; AI automation developer. Interactive CV, projects and all EAS Dev accounts.">
+<meta name="twitter:image" content="https://elsayed-easio.github.io/assets/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://elsayed-easio.github.io/#person",
+      "name": "Elsayed Ashraf Abdelfattah Salah",
+      "alternateName": ["السيد أشرف عبد الفتاح صلاح", "Elsayed Ashraf", "EAS Dev"],
+      "url": "https://elsayed-easio.github.io/",
+      "image": "https://elsayed-easio.github.io/assets/img/elsayed.png",
+      "jobTitle": "Web & AI Automation Developer",
+      "description": "Web developer and n8n AI automation builder from Egypt, founder of the EAS Dev brand.",
+      "address": {"@type": "PostalAddress", "addressRegion": "Menoufia", "addressCountry": "EG"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Menoufia University"},
+      "knowsLanguage": ["ar", "en"],
+      "knowsAbout": ["n8n", "Workflow automation", "Chatbots", "Web development", "HTML", "CSS", "JavaScript", "PHP", "Laravel", "Python", "Next.js"],
+      "worksFor": {"@id": "https://elsayed-easio.github.io/#brand"},
+      "sameAs": [
+        "https://github.com/elsayed-easio",
+        "https://www.upwork.com/freelancers/~0196f8e3015e06638a",
+        "https://www.youtube.com/channel/UCqsLrXa9ft8--G3oC_UyHvw",
+        "https://www.tiktok.com/@eas.dev",
+        "https://www.instagram.com/easvisionstories/",
+        "https://www.facebook.com/108662667711233"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://elsayed-easio.github.io/#brand",
+      "name": "EAS Dev",
+      "alternateName": "EAS DEV",
+      "url": "https://elsayed-easio.github.io/",
+      "logo": "https://elsayed-easio.github.io/assets/img/eas-dev-logo.png",
+      "founder": {"@id": "https://elsayed-easio.github.io/#person"},
+      "sameAs": [
+        "https://www.youtube.com/channel/UCqsLrXa9ft8--G3oC_UyHvw",
+        "https://www.tiktok.com/@eas.dev",
+        "https://www.instagram.com/easvisionstories/",
+        "https://www.facebook.com/108662667711233"
+      ]
+    },
+    {"@type": "ProfilePage", "url": "https://elsayed-easio.github.io/", "name": "EAS Dev | Elsayed Ashraf Abdelfattah Salah", "mainEntity": {"@id": "https://elsayed-easio.github.io/#person"}}
+  ]
+}
+</script>
+</head>
+<body class="loading">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/img/eas-dev-logo.webp" alt="" width="96" height="96">
+  <div class="ld-bar"><i id="ldBar"></i></div>
+  <b id="ldNum">0</b>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><i></i></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-brand"><img src="assets/img/eas-dev-logo.webp" width="34" height="34" alt="EAS Dev logo"><span>EAS <b>DEV</b></span></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+    <a href="#lab"><span class="en">Live demo</span><span class="ar">تجربة حيّة</span></a>
+    <a href="#work"><span class="en">Work</span><span class="ar">المشاريع</span></a>
+    <a href="#journey"><span class="en">Journey</span><span class="ar">رحلتي</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+  </nav>
+  <button class="lang" id="langBtn" type="button" aria-label="Switch language"><span class="en">عربي</span><span class="ar">EN</span></button>
+</header>
+
+<main id="top">
+
+  <section class="hero" data-shape="0">
+    <div class="hero-text">
+      <p class="hello"><span class="dot"></span><span class="en">Available for freelance projects</span><span class="ar">متاح لمشاريع فري لانس</span></p>
+      <h1 class="hero-name">
+        <span class="en"><span class="line"><span>Elsayed Ashraf</span></span><span class="line"><span>Abdelfattah <em>Salah</em></span></span></span>
+        <span class="ar"><span class="line"><span>السيد أشرف</span></span><span class="line"><span>عبد الفتاح <em>صلاح</em></span></span></span>
+      </h1>
+      <p class="hero-role"><span class="en">Web &amp; AI Automation Developer</span><span class="ar">مطوّر مواقع وأتمتة بالذكاء الاصطناعي</span> <span class="sep">/</span> <span class="typed" id="typed">n8n</span></p>
+      <p class="hero-sub">
+        <span class="en">I build websites and n8n automations that save businesses hours of repetitive work, in Arabic and English.</span>
+        <span class="ar">بابني مواقع وأتمتة n8n بتوفّر على الشركات ساعات من الشغل المتكرر، بالعربي والإنجليزي.</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn primary magnetic" href="#work"><span class="en">See my work</span><span class="ar">شوف شغلي</span></a>
+        <a class="btn ghost magnetic" href="https://www.upwork.com/freelancers/~0196f8e3015e06638a" target="_blank" rel="noopener"><span class="en">Hire me on Upwork</span><span class="ar">اشتغل معايا على Upwork</span></a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="orbit o1"></div><div class="orbit o2"></div>
+      <picture>
+        <source srcset="assets/img/elsayed.webp" type="image/webp">
+        <img src="assets/img/elsayed.png" width="719" height="806" alt="Elsayed Ashraf Abdelfattah Salah, founder of EAS Dev" fetchpriority="high">
+      </picture>
+      <span class="chip c1">n8n</span><span class="chip c2">Laravel</span><span class="chip c3">Python</span><span class="chip c4">AI</span>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section id="about" class="about" data-shape="1">
+    <div class="wrap">
+      <h2 class="kicker"><span class="en">About EAS Dev</span><span class="ar">عن EAS Dev</span></h2>
+      <p class="statement split">
+        <span class="en">I'm Elsayed, the developer behind EAS Dev. I turn the tasks that eat your time into workflows that run by themselves, and I build clean websites that bring customers in.</span>
+        <span class="ar">أنا السيد، المطوّر اللي ورا EAS Dev. باحوّل المهام اللي بتاكل وقتك لـ workflows بتشتغل لوحدها، وبابني مواقع نضيفة بتجيب لك عملاء.</span>
+      </p>
+      <div class="about-grid">
+        <p>
+          <span class="en">Mathematics &amp; Computer Science graduate from Menoufia University, Egypt. I connect apps with n8n (triggers, schedules, APIs), build chatbots and auto-replies, and ship responsive sites and full web apps with Laravel and Python, in Arabic right-to-left and English.</span>
+          <span class="ar">خريج رياضيات وعلوم حاسب من جامعة المنوفية. باربط التطبيقات ببعض بـ n8n (تريجرز، جداول، APIs)، باعمل شات بوت وردود تلقائية، وبابني مواقع متجاوبة وتطبيقات ويب كاملة بـ Laravel و Python، بالعربي والإنجليزي.</span>
+        </p>
+        <div class="stats">
+          <div><b data-count="6" data-stat="projects">0</b><span class="en">projects built</span><span class="ar">مشاريع منفّذة</span></div>
+          <div><b data-count="7" data-stat="courses">0</b><span class="en">courses &amp; certificates</span><span class="ar">كورسات وشهادات</span></div>
+          <div><b data-count="15" data-stat="skills">0</b><span class="en">skills</span><span class="ar">مهارة</span></div>
+          <div><b>AR/EN</b><span class="en">languages</span><span class="ar">اللغات</span></div>
+        </div>
+      </div>
+      <div class="services">
+        <article class="svc tilt"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3><span class="en">n8n automation</span><span class="ar">أتمتة n8n</span></h3><p><span class="en">Workflows with triggers, schedules and API integrations that connect your apps.</span><span class="ar">Workflows بتريجرز وجداول وربط APIs بين تطبيقاتك.</span></p></article>
+        <article class="svc tilt"><svg viewBox="0 0 24 24"><path d="M4 4h16v11H8l-4 4zM8 9h8M8 12h5"/></svg><h3><span class="en">Chatbots &amp; auto-replies</span><span class="ar">شات بوت وردود تلقائية</span></h3><p><span class="en">Telegram bots and smart replies, like the EAS DEV bot built with n8n.</span><span class="ar">بوتات تليجرام وردود ذكية، زي بوت EAS DEV المبني بـ n8n.</span></p></article>
+        <article class="svc tilt"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9h18M7 7h.01M10 7h.01"/></svg><h3><span class="en">Websites &amp; web apps</span><span class="ar">مواقع وتطبيقات ويب</span></h3><p><span class="en">Responsive sites and apps in HTML/CSS/JS, Laravel and Python.</span><span class="ar">مواقع وتطبيقات متجاوبة بـ HTML/CSS/JS و Laravel و Python.</span></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story" data-shape="2" aria-label="What I build">
+    <div class="story-pin">
+      <p class="story-pre"><span class="en">More than code</span><span class="ar">أكتر من مجرد كود</span></p>
+      <h2 class="story-h"><span class="en">I don't just build</span><span class="ar">أنا مش بس ببني</span></h2>
+      <div class="story-words" aria-hidden="true">
+        <b class="sw">WEBSITES.</b><b class="sw">WEB APPS.</b><b class="sw">CHATBOTS.</b><b class="sw">AUTOMATIONS.</b><b class="sw g">SYSTEMS THAT WORK FOR YOU.</b>
+      </div>
+      <p class="sr">Websites, web apps, chatbots, automations: systems that work for you.</p>
+      <div class="story-bar"><i id="storyBar"></i></div>
+    </div>
+  </section>
+
+  <section id="lab" class="lab" data-shape="2">
+    <div class="wrap">
+      <h2 class="title"><span class="en">Watch an automation run</span><span class="ar">اتفرّج على أتمتة شغالة</span></h2>
+      <p class="lead"><span class="en">An interactive model of my EAS DEV Telegram bot, built in n8n. Drag the nodes, then press Run.</span><span class="ar">نموذج تفاعلي لبوت تليجرام EAS DEV اللي بنيته على n8n. حرّك النودز، وبعدين دوس تشغيل.</span></p>
+      <div class="flow-shell">
+        <div class="flow-bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="flow-name">Telegram Bot - EAS</span>
+          <button class="run magnetic" id="runBtn" type="button"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg><span class="en">Run workflow</span><span class="ar">تشغيل</span></button>
+        </div>
+        <div class="flow" id="flow">
+          <svg class="wires" id="wires" aria-hidden="true"></svg>
+          <div class="node trig" data-id="t" style="left:3%;top:40%"><i class="ico">TG</i><b>Telegram Trigger</b><small>on message</small></div>
+          <div class="node" data-id="s" style="left:25%;top:40%"><i class="ico">⇆</i><b>Switch</b><small>route command</small></div>
+          <div class="node" data-id="h" style="left:48%;top:7%"><i class="ico">?</i><b>/help</b><small>command list</small></div>
+          <div class="node" data-id="n" style="left:48%;top:40%"><i class="ico">RSS</i><b>/news</b><small>AI news feed</small></div>
+          <div class="node" data-id="f" style="left:48%;top:73%"><i class="ico">…</i><b>Fallback</b><small>unknown command</small></div>
+          <div class="node out" data-id="r" style="left:74%;top:40%"><i class="ico">✓</i><b>Send reply</b><small>Telegram</small></div>
+        </div>
+        <pre class="term" id="term" aria-live="polite"><span class="muted">$ waiting for a message…</span></pre>
+      </div>
+      <p class="note"><span class="en">Demo data. The real workflow replies in Egyptian Arabic with the latest five AI headlines.</span><span class="ar">بيانات تجريبية. الـ workflow الحقيقي بيرد بالعامية المصرية بآخر 5 عناوين أخبار ذكاء اصطناعي.</span></p>
+    </div>
+  </section>
+
+  <section id="work" class="work" data-shape="3">
+    <div class="work-head wrap">
+      <h2 class="title"><span class="en">Selected work</span><span class="ar">مشاريع مختارة</span></h2>
+      <p class="lead"><span class="en">Real projects, real screenshots.</span><span class="ar">مشاريع حقيقية وصور حقيقية.</span></p>
+    </div>
+    <div class="track-wrap" id="trackWrap">
+      <div class="track" id="track">
+        <article class="proj tilt">
+          <div class="shot"><img src="assets/img/gym.webp" width="1000" height="625" loading="lazy" alt="EAS GYM website home page"><img class="alt" src="assets/img/gym-admin.webp" width="1000" height="625" loading="lazy" alt="EAS GYM admin dashboard"></div>
+          <div class="pbody">
+            <span class="ptype"><span class="en">Full-stack web app</span><span class="ar">تطبيق ويب متكامل</span></span>
+            <h3>EAS GYM</h3>
+            <p><span class="en">Arabic gym website: plans, trainers, classes, online membership booking and an admin dashboard with reports.</span><span class="ar">موقع عربي لصالة رياضية: باقات ومدربين وحصص، حجز اشتراكات أونلاين، ولوحة إدارة بتقارير.</span></p>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>PostgreSQL</li></ul>
+            <a href="https://github.com/elsayed-easio/eas-gym-showcase" target="_blank" rel="noopener" class="plink"><span class="en">View showcase</span><span class="ar">شوف المشروع</span> ↗</a>
+          </div>
+        </article>
+        <article class="proj tilt">
+          <div class="shot"><img src="assets/img/fitness.webp" width="1000" height="625" loading="lazy" alt="EAS Home Fitness landing page"><img class="alt" src="assets/img/fitness-coach.webp" width="1000" height="625" loading="lazy" alt="EAS Home Fitness AI coach"></div>
+          <div class="pbody">
+            <span class="ptype"><span class="en">Platform with AI coach</span><span class="ar">منصة بمدرب ذكي</span></span>
+            <h3>EAS Home Fitness</h3>
+            <p><span class="en">Arabic home-fitness platform: workout programs, calories and macros calculator, and an AI coach that tracks progress.</span><span class="ar">منصة لياقة من البيت: برامج تمارين، حاسبة سعرات وماكروز، ومدرب ذكي بيتابع تقدمك.</span></p>
+            <ul class="tags"><li>Web app</li><li>AI coach</li><li>RTL</li></ul>
+          </div>
+        </article>
+        <article class="proj tilt">
+          <div class="shot"><img src="assets/img/monabbehy.webp" width="1000" height="625" loading="lazy" alt="Monabbehy reminders app"></div>
+          <div class="pbody">
+            <span class="ptype"><span class="en">Laravel web app</span><span class="ar">تطبيق Laravel</span></span>
+            <h3><span class="en">Monabbehy</span><span class="ar">منبّهي</span></h3>
+            <p><span class="en">Arabic reminders app for appointments and medicine times, with browser and email alerts before each one.</span><span class="ar">تطبيق عربي للمواعيد والتذكيرات، بتنبيه في المتصفح وعلى الإيميل قبل كل ميعاد.</span></p>
+            <ul class="tags"><li>Laravel 12</li><li>PHP 8.3</li><li>RTL</li></ul>
+            <a href="https://github.com/elsayed-easio/reminders-app" target="_blank" rel="noopener" class="plink">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="proj tilt">
+          <div class="shot"><img src="assets/img/clinic.webp" width="1000" height="625" loading="lazy" alt="Clinic booking system"></div>
+          <div class="pbody">
+            <span class="ptype"><span class="en">Booking system</span><span class="ar">نظام حجز</span></span>
+            <h3><span class="en">Clinic booking</span><span class="ar">عيادتي</span></h3>
+            <p><span class="en">Patients book a free slot in under a minute; the admin manages schedule, patients and doctors from one dashboard.</span><span class="ar">المريض يحجز في أقل من دقيقة، والمدير يدير الجدول والمرضى والأطباء من لوحة واحدة.</span></p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li></ul>
+            <a href="https://github.com/elsayed-easio/clinic-booking" target="_blank" rel="noopener" class="plink">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="proj tilt">
+          <div class="shot code"><pre>analyze("نص عربي")
+→ words: 128
+→ sentiment: positive
+→ diacritics removed ✓</pre></div>
+          <div class="pbody">
+            <span class="ptype"><span class="en">Python NLP</span><span class="ar">بايثون ومعالجة لغة</span></span>
+            <h3><span class="en">Arabic NLP tools</span><span class="ar">أدوات النص العربي</span></h3>
+            <p><span class="en">Arabic text analysis (words, sentences, diacritics removal) and dictionary-based sentiment analysis.</span><span class="ar">تحليل النص العربي (كلمات وجمل وإزالة تشكيل) وتحليل مشاعر بقاموس كلمات.</span></p>
+            <ul class="tags"><li>Python</li><li>NLP</li></ul>
+            <a href="https://github.com/elsayed-easio/arabic-sentiment-analyzer" target="_blank" rel="noopener" class="plink">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" data-shape="3" aria-labelledby="skillsT">
+    <h2 class="sr" id="skillsT">Skills</h2>
+    <div class="marquee"><div class="mq"><span>n8n</span><span>Automation</span><span>Chatbot Development</span><span>Telegram</span><span>Artificial Intelligence</span><span>Python</span><span>n8n</span><span>Automation</span><span>Chatbot Development</span><span>Telegram</span><span>Artificial Intelligence</span><span>Python</span></div></div>
+    <div class="marquee rev"><div class="mq"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>Responsive Design</span><span>Landing Pages</span><span>Front-End Development</span><span>Web Development</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>Responsive Design</span><span>Landing Pages</span><span>Front-End Development</span><span>Web Development</span></div></div>
+  </section>
+
+  <section id="journey" class="journey" data-shape="4">
+    <div class="wrap">
+      <h2 class="title"><span class="en">Education &amp; certificates</span><span class="ar">التعليم والشهادات</span></h2>
+      <ol class="tl" id="tl">
+        <li class="big"><time>2021 – 2025</time><h3><span class="en">B.Sc. Mathematics &amp; Computer Science</span><span class="ar">بكالوريوس رياضيات وعلوم حاسب</span></h3><p><span class="en">Faculty of Science, Menoufia University · Grade: Very Good</span><span class="ar">كلية العلوم، جامعة المنوفية · التقدير: جيد جدًا</span></p></li>
+        <li><time>Dec 2026</time><h3>Claude AI Course</h3><p>Coursat Plus</p></li>
+        <li><time>Dec 2026</time><h3>Python Programming Guide</h3><p>Coursat Plus</p></li>
+        <li><time>May 2025</time><h3>Introduction to Cloud Computing</h3><p>almentor</p></li>
+        <li><time>May 2025</time><h3>Data Science Libraries in Python</h3><p>almentor</p></li>
+        <li><time>May 2025</time><h3>Python for Data Science: Basics</h3><p>almentor</p></li>
+        <li><time>2025</time><h3>PHP Full Stack · <span class="en">Excellent</span><span class="ar">ممتاز</span></h3><p>American Academy for Engineering Training (AAET)</p></li>
+        <li><time>20 h</time><h3>Data Analysis Program</h3><p>Creativa, Menoufia Hub</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" data-shape="5">
+    <div class="wrap">
+      <h2 class="mega"><span class="en">Got a task that eats your time?</span><span class="ar">عندك مهمة بتاكل وقتك؟</span></h2>
+      <p class="lead"><span class="en">Tell me about it, and I'll show you how to automate it.</span><span class="ar">احكيلي عنها، وأنا أوريك إزاي نعملها أوتوماتيك.</span></p>
+      <a class="btn primary big magnetic" href="https://www.upwork.com/freelancers/~0196f8e3015e06638a" target="_blank" rel="noopener"><span class="en">Start a project on Upwork</span><span class="ar">ابدأ مشروع على Upwork</span> →</a>
+      <ul class="socials">
+        <li><a class="magnetic" href="https://github.com/elsayed-easio" target="_blank" rel="noopener me"><b>GitHub</b><span>@elsayed-easio</span></a></li>
+        <li><a class="magnetic" href="https://www.youtube.com/channel/UCqsLrXa9ft8--G3oC_UyHvw" target="_blank" rel="noopener me"><b>YouTube</b><span>EAS Dev</span></a></li>
+        <li><a class="magnetic" href="https://www.tiktok.com/@eas.dev" target="_blank" rel="noopener me"><b>TikTok</b><span>@eas.dev</span></a></li>
+        <li><a class="magnetic" href="https://www.instagram.com/easvisionstories/" target="_blank" rel="noopener me"><b>Instagram</b><span>@easvisionstories</span></a></li>
+        <li><a class="magnetic" href="https://www.facebook.com/108662667711233" target="_blank" rel="noopener me"><b>Facebook</b><span>EAS Dev</span></a></li>
+        <li><a class="magnetic" href="https://www.upwork.com/freelancers/~0196f8e3015e06638a" target="_blank" rel="noopener me"><b>Upwork</b><span>Elsayed A.</span></a></li>
+      </ul>
+    </div>
+    <footer class="foot">
+      <span>© <span id="yr">2026</span> EAS Dev · Elsayed Ashraf Abdelfattah Salah · Menoufia, Egypt</span>
+      <span class="muted"><span class="en">Hand-coded with Three.js, GSAP and plain JavaScript</span><span class="ar">مكتوب بإيدي بـ Three.js و GSAP و JavaScript</span></span>
+    </footer>
+  </section>
+</main>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/ui.js"></script>
+<script type="module" src="assets/scene.js"></script>
+</body>
+</html>
