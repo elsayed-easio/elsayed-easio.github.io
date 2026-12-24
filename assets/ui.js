@@ -164,7 +164,7 @@
   /* ---------- GSAP scroll animations ---------- */
   if (hasGsap && window.ScrollTrigger && !reduce) {
     gsap.registerPlugin(ScrollTrigger);
-    $$('.kicker, .title, .lead, .about-grid > *, .svc, .flow-shell, .tl li, .mega, .socials li, .contact .btn').forEach(el => {
+    $$('.kicker, .title, .lead, .about-grid > *, .svc, .flow-shell, .now li, .tl li, .mega, .socials li, .contact .btn').forEach(el => {
       gsap.from(el, { y: 50, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } });
     });
     gsap.to('.hero-photo', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
